@@ -1,0 +1,24 @@
+<!-- AI CHATBOT -->
+<div class="cb-tip" id="cbTip" role="button" tabindex="0"><b>Hi there! 👋</b>Questions about your roof? Ask our assistant — instant answers.<button type="button" id="cbTipX" aria-label="Dismiss"><svg class="ic" style="width:16px;height:16px"><use href="#i-x"/></svg></button></div>
+<button class="cb-btn" id="cbBtn" aria-label="Open chat assistant" aria-expanded="false" aria-controls="cb">
+  <svg class="ic i1"><use href="#i-chat"/></svg><svg class="ic i2"><use href="#i-x"/></svg><span class="cb-badge" id="cbBadge">1</span>
+</button>
+<section class="cb" id="cb" role="dialog" aria-modal="false" aria-label="Action Roofing assistant">
+  <div class="cb-h">
+    <div class="cb-av"><svg><use href="#i-roof"/></svg></div>
+    <div><strong>Action Roofing Assistant</strong><small id="cbStatus">Online · replies instantly</small></div>
+    <div class="act">
+      <a href="tel:+15128441802" aria-label="Call (512) 844.1802" title="Call us"><svg class="ic"><use href="#i-phone"/></svg></a>
+      <button id="cbReset" type="button" aria-label="Restart conversation" title="Restart"><svg class="ic"><use href="#i-refresh"/></svg></button>
+      <button id="cbX" type="button" aria-label="Close chat" title="Close"><svg class="ic"><use href="#i-down"/></svg></button>
+    </div>
+  </div>
+  <div class="cb-m" id="cbM" aria-live="polite"></div>
+  <form class="cb-f" id="cbF">
+    <input id="cbI" placeholder="Ask about roofs, storms, estimates…" autocomplete="off" aria-label="Your question" maxlength="400">
+    <button type="button" class="cb-mic" id="cbMic" aria-label="Speak your question" hidden><svg class="ic"><use href="#i-mic"/></svg></button>
+    <button type="submit" class="cb-send" aria-label="Send"><svg class="ic"><use href="#i-send"/></svg></button>
+  </form>
+  <div class="cb-foot">Automated assistant · For exact quotes call <a href="tel:+15128441802">(512) 844.1802</a></div>
+</section>
+
